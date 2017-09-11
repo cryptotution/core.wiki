@@ -1,1 +1,1 @@
-Welcome to the core wiki!
+[[Standard Smart Contract Definitions]]
