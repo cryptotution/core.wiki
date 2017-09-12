@@ -1,0 +1,9 @@
+A Blockchain Transaction Clearing Service (BTCS) allows for the exchange of mutually acceptable issues (be it currency or otherwise) between two disparate parties. A BTCS receives deposits of issues into accounts which it controls and allows for the dispersion of those issues through a claim system.
+
+A client would establish an account with the BTCS and then setup a method of exchanging an issue between the BTCS and an external account. For example, in the case of a BTCS operating in US Dollars, the client may utilize a debit card to make claims to the BTCS, or may utilize ACH to receive claims. 
+
+The BTCS guarantees to all participating parties that the BTCS itself has actual control over the asset associated with the claims entered into them in their entirety. In principal, the value of all claims / liabilities outstanding plus the value of all wallet accounts within a particular issue's blockchain should directly match the holdings of that issue by the BTCS. 
+
+One BTCS could establish a relationship with another BTCS to facilitate the clearing of issues in between themselves. These relationships could span multiple levels of separation. For example, if BTCS 1 had a relationship with BTCS 2, and BTCS 2 had a relationship with BTCS 3, BTCS 2 could facilitate the clearing of issues between clients of BTCS 1 and BTCS 3. The end customer of BTCS 1 would publicize that it could receive payments through BTCS 1, and BTCS 1 would publicize that it could receive payments through BTCS 1. A customer of BTCs 3
+
+Each BTCS is responsible for establishing its own rules, policies and procedures pertaining to the establishment, maintenance and use of an account within the BTCS. The BTCS is responsible for ensuring that all transactions are conducted in accordance with appropriate laws and regulations.
