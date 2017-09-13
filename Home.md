@@ -3,3 +3,5 @@
 [[Inter Blockchain Claim Model]]
 
 [[Blockchain Transaction Clearing Service]]
+
+[[Blockchain Capabilities Specification]]
