@@ -1,0 +1,1 @@
+The Blockchain Capabilities Specification (BCS) provides a statement of a particular blockchain a parameters and can be provided both on and off the blockchain and in both human and machine readable formats. 
