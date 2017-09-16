@@ -1,2 +1,4 @@
-|Unique Name|Location stored in WebApp|Location Stored in Blockchain|Description|
-|test|test|test|test|
+* Account information
+
+|Unique Name|Location stored in WebApp|Location Stored in Blockchain|Description|Valid Values|
+|test|test|test|test|test|
