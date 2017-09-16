@@ -1,0 +1,1 @@
+ Created on the administrative block chain of the exchange. You can save all the information about the account holder, and is used as a reference  identifier for other transaction. The client contract protect the funds in it by requiring that one of several password be provided along with the execution of any function within the contract m.
