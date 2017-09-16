@@ -7,3 +7,5 @@
 [[Blockchain Capabilities Specification]]
 
 [[Order Execution Process]]
+
+[[Client contract]]
